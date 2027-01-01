@@ -1,0 +1,7 @@
+.venv/
+.venv-mysql/
+logs/
+netflix/target/
+netflix/dbt_packages/
+netflix/logs/
+profiles.yml
